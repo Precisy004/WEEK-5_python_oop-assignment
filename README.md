@@ -2,8 +2,8 @@
 
 This project contains my solutions for two OOP activities in Python:
 
-1. Assignment 1 – Design Your Own Class**
-2. Activity 2 – Polymorphism Challenge**
+1. Assignment 1 – Design Your Own Class
+2. Activity 2 – Polymorphism Challenge
 
 It shows how classes, objects, inheritance, and polymorphism work in a fun and easy way.
 
